@@ -1,0 +1,114 @@
+{
+    "items":  [
+                  {
+                      "id":  "browser-nav-netflix",
+                      "title":  "Netflix",
+                      "url":  "https://www.netflix.com/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=netflix.com\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  10
+                  },
+                  {
+                      "id":  "browser-nav-tubo",
+                      "title":  "Tubo",
+                      "url":  "https://www.tubeonline.net/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=tubeonline.net\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  20
+                  },
+                  {
+                      "id":  "browser-nav-guandan",
+                      "title":  "Happy Guandan",
+                      "url":  "https://www.guandan.cards/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=guandan.cards\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  30
+                  },
+                  {
+                      "id":  "browser-nav-iteleflix",
+                      "title":  "iTeleflix",
+                      "url":  "https://iteleflix.com/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=iteleflix.com\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  40
+                  },
+                  {
+                      "id":  "browser-nav-teledirecto",
+                      "title":  "Teledirecto",
+                      "url":  "https://www.teledirecto.es/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=teledirecto.es\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  50
+                  },
+                  {
+                      "id":  "browser-nav-tdtchannels",
+                      "title":  "TDTChannels",
+                      "url":  "https://player.tdtchannels.com/television",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=tdtchannels.com\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  60
+                  },
+                  {
+                      "id":  "browser-nav-plex",
+                      "title":  "Plex Live TV",
+                      "url":  "https://watch.plex.tv/es/live-tv/category/en-espanol",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=plex.tv\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  70
+                  },
+                  {
+                      "id":  "browser-nav-pluto",
+                      "title":  "Pluto TV",
+                      "url":  "https://pluto.tv/es/watch/live-tv/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=pluto.tv\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  80
+                  },
+                  {
+                      "id":  "browser-nav-tivify",
+                      "title":  "Tivify",
+                      "url":  "https://www.tivify.es/es/canales",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=tivify.es\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  90
+                  },
+                  {
+                      "id":  "browser-nav-tiktok",
+                      "title":  "TikTok",
+                      "url":  "https://www.tiktok.com/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=tiktok.com\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  100
+                  }
+              ]
+}
