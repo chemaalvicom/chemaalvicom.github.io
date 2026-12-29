@@ -109,6 +109,28 @@
                       "iconHeight":  128,
                       "enabled":  true,
                       "sortOrder":  100
+                  },
+                  {
+                      "id":  "browser-nav-as",
+                      "title":  "AS",
+                      "url":  "https://as.com/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=as.com\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  110
+                  },
+                  {
+                      "id":  "browser-nav-marca",
+                      "title":  "Marca",
+                      "url":  "https://www.marca.com/",
+                      "iconURL":  "https://www.google.com/s2/favicons?domain=marca.com\u0026sz=128",
+                      "iconKey":  null,
+                      "iconWidth":  128,
+                      "iconHeight":  128,
+                      "enabled":  true,
+                      "sortOrder":  120
                   }
               ]
 }
